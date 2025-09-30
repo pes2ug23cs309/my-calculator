@@ -19,11 +19,11 @@ class TestBasicOperations:
         assert subtract(10, 4) == 6
 
     def test_add_negative_numbers(self):
-        assert add(-5, -5) == -10
-        assert add(-10, 5) == -5
+        assert add(-1, -1) == -2
+        assert add(-5, 3) == -2
     def test_subtract_negative_numbers(self):
-        assert subtract(-3, -4) == 1
-        assert subtract(-7, -5) == -2
+        assert subtract(-1, -1) == 0
+        assert subtract(-5, -3) == -2
 
 class TestMultiplyDivideWithValidation:
     """Test multiplication and division with input validation."""
